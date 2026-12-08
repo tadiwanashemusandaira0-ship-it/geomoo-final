@@ -1,0 +1,6 @@
+{
+  "name": "Geomoo",
+  "description": "Smart cattle tracking, GPS geofencing, and livestock health monitoring platform powered by Python, JavaScript, and HTML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
